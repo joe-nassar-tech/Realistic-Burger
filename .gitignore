@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.local/
+.qa/
+*.mp4
+*.webm
+.env*
+*.log
+.DS_Store
